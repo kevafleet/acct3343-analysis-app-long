@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import plotly.express as px
+import yfinance as yf
 
 st.set_page_config(page_title="Buy or Sell your Stocks?", layout="wide")
 st.title("Buy or Sell your Stocks?")
