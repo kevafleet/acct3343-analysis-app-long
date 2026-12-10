@@ -3,8 +3,8 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 
-st.set_page_config(page_title="Buy or Sell your stocks?", layout="wide")
-st.title("Overvalued Stock Screen")
+st.set_page_config(page_title="Buy or Sell your Stocks?", layout="wide")
+st.title("Buy or Sell your Stocks?")
 
 # ---------- 1. Load data ----------
 @st.cache_data
